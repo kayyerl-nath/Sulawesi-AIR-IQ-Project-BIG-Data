@@ -1,0 +1,10 @@
+requests
+pandas
+numpy
+pyarrow
+duckdb
+scikit-learn
+xgboost
+scipy
+streamlit
+plotly
